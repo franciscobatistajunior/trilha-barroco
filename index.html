@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100d0b">
+    <title>Trilha do Barroco | Galeria Interativa</title>
+    <link rel="preconnect" href="https://commons.wikimedia.org">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <main class="app">
+      <section class="welcome screen is-active" id="welcome-screen" aria-labelledby="main-title">
+        <p class="eyebrow">Experiência artística interativa</p>
+        <h1 id="main-title">Trilha do <span>Barroco</span></h1>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="intro">
+          Entre em uma galeria onde a emoção emerge do contraste entre luz e sombra.
+          No Barroco, a dramaticidade transforma gestos, silêncios e sentimentos humanos
+          em cenas intensas.
+        </p>
+        <p class="invitation">Observe cada obra com atenção. Depois, sua memória conduzirá a trilha.</p>
+        <button class="primary-button" id="start-button" type="button">
+          Iniciar visita
+        </button>
+      </section>
+
+      <section class="gallery screen" id="gallery-screen" aria-label="Galeria interativa">
+        <header class="gallery-header">
+          <div>
+            <p class="eyebrow">Galeria barroca</p>
+            <p class="phase-label" id="phase-label">Fase 01 / 10</p>
+          </div>
+          <div class="score-card" aria-live="polite">
+            <span>Pontos</span>
+            <strong id="score">0</strong>
+          </div>
+        </header>
+
+        <div class="exhibition" id="exhibition">
+          <figure class="art-frame">
+            <img id="artwork" src="" alt="">
+            <div class="image-fallback" id="image-fallback" hidden>
+              Não foi possível carregar a reprodução desta obra.
+            </div>
+          </figure>
+
+          <aside class="art-caption">
+            <p class="room-label" id="room-label"></p>
+            <h2 id="art-title"></h2>
+            <p class="artist" id="artist"></p>
+            <p class="curiosity" id="curiosity"></p>
+            <a class="source-link" id="art-source" href="" target="_blank" rel="noreferrer">
+              Fonte da reprodução
+            </a>
+            <div class="observation-status" aria-live="polite">
+              <span>Tempo de observação</span>
+              <div class="timer-track" aria-hidden="true">
+                <div class="timer-fill" id="timer-fill"></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <section class="question-panel" id="question-panel" aria-labelledby="question-title" hidden>
+          <p class="eyebrow">Memória do olhar</p>
+          <h2 id="question-title"></h2>
+          <div class="options" id="options"></div>
+          <p class="feedback" id="feedback" aria-live="polite"></p>
+        </section>
+      </section>
+
+      <section class="result screen" id="result-screen" aria-labelledby="result-title">
+        <p class="eyebrow">Percurso concluído</p>
+        <h2 id="result-title">Sua visita terminou</h2>
+        <p class="result-text">
+          Você atravessou dez encontros com o Barroco: luz, gesto, retrato,
+          devoção e a invenção artística que também floresceu no Brasil.
+        </p>
+        <p class="final-score">
+          Pontuação: <strong id="final-score">0</strong> / <span id="maximum-score">1000</span>
+        </p>
+        <button class="primary-button" id="restart-button" type="button">Refazer trilha</button>
+      </section>
+    </main>
+
+    <div class="transition-curtain" id="transition-curtain" aria-hidden="true">
+      <p id="transition-message"></p>
+    </div>
+
+    <footer class="credits">
+      Reproduções e fotografias documentais via
+      <a href="https://commons.wikimedia.org/" target="_blank" rel="noreferrer">Wikimedia Commons</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
